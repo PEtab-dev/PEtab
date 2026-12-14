@@ -102,8 +102,7 @@ Election of Editors
 +++++++++++++++++++
 
 Editors are elected for 3 years by the PEtab forum. Editors may serve
-multiple terms, but there needs to be a break of 1 year between subsequent
-terms. To maintain continuity, not all editors shall be replaced at the same
+multiple terms. To maintain continuity, not all editors shall be replaced at the same
 time. Editors may resign any time before the end of their term.
 
 Whenever an Editor position becomes vacant:
